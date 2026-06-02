@@ -1,0 +1,13 @@
+plant_id,plant_name,city,state,region,plant_capacity_units_per_day,plant_manager,opening_date
+101,HYDERABAD AUTO COMPONENTS PLANT,Hyderabad,Telangana,South,85000,Anita Reddy,2015-06-01
+102,Pune Industrial Hub,Pune,Maharashtra,West,92000,Rajesh Sharma,2013-03-15
+103,Chennai Precision Parts,Chennai,Tamil Nadu,SOUTTH,78000,Meena Iyer,2016-09-10
+104,Ahmedabad Metal Works,Ahmedabad,Gujarat,West,70000,Suresh Patel,2012-07-22
+105,Delhi Machine Parts Factory,New Delhi,Delhi,North,65000,Vikram Singh,2017-01-05
+106,Bengaluru Assembly Unit,Bengaluru,Karnataka,south-west,88000,Pooja Nair,2014-11-30
+107,Kolkata Heavy Engineering,Kolkata,West Bengal,East,60000,Amit Das,2011-04-18
+108,Ludhiana Auto Parts,Ludhiana,Punjab,North,55000,,2018-08-12
+109,Nagpur Casting Plant,Nagpur,Maharashtra,West,72000,Ravi Deshmukh,2015-02-25
+110,JAIPUR PRECISION WORKS,Jaipur,Rajasthan,North,999999,Kavita Mathur,2019-05-07
+111,coimbatore textile machinery,COIMBATORE,Tamil Nadu,South,50000,Senthil Kumar,2020-03-14
+112,Bhubaneswar Steel Components,Bhubaneswar,Odisha,East,45000,Sunita Pradhan,2027-04-01
